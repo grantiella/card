@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios de limpieza</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    body {
+      /* Fondo SVG completo y transparente */
+      background-image: url('fondo.svg');
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-color: transparent;
+
+      /* Centrado vertical y horizontal */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .contenido {
+      background-color: transparent;
+      text-align: center;
+      padding: 1.5rem;
+      max-width: 90%;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem 0;
+      font-size: 2.25rem;
+      color: #1f2937;
+      text-shadow: 0 2px 8px rgba(255, 255, 255, 0.85);
+    }
+
+    .nombre {
+      margin: 0 0 1.5rem 0;
+      font-size: 1.35rem;
+      color: #374151;
+      font-weight: 600;
+      text-shadow: 0 2px 8px rgba(255, 255, 255, 0.85);
+    }
+
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: #25D366;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.15rem;
+      font-weight: 600;
+      padding: 12px 24px;
+      border-radius: 50px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #1ebe5d;
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    .descripcion {
+      margin: 1.5rem auto 0 auto;
+      max-width: 480px;
+      font-size: 1.05rem;
+      line-height: 1.5;
+      color: #374151;
+      font-weight: 500;
+      text-shadow: 0 2px 8px rgba(255, 255, 255, 0.85);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contenido">
+    <h1>Servicios de limpieza</h1>
+    <p class="nombre">Julio Manuel Pérez Aguilar</p>
+    
+    <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+      </svg>
+      <span>654 72 80 99</span>
+    </a>
+
+    <p class="descripcion">
+      Limpieza de cristales • Fin de obra • Comunidades • Oficinas y hogares
+    </p>
+  </div>
+
+</body>
+</html>
